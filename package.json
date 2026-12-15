@@ -1,0 +1,75 @@
+{
+  "name": "dsh-selfmedia-workbench",
+  "version": "0.3.0",
+  "private": true,
+  "description": "自媒体工作台 · 公众号选题→写稿→审稿→排版→配图→发布，加绘图工作台",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./media/selfmedia-logo.png",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "media",
+    "locale",
+    "tools",
+    "skills",
+    "assets",
+    "docs",
+    "cordis.patch.yml",
+    "install.py",
+    "SKILLS-CREDITS.md",
+    "LICENSE",
+    "README.md",
+    "DEVELOPMENT.md",
+    "PLUGIN.md",
+    "配图路线.md",
+    "writing-dna"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.2.0-rc.1 <0.3.0",
+    "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.0-rc.1 <0.3.0",
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-slots": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-primitives": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ye1239677866-sketch/dsh-selfmedia-workbench.git"
+  },
+  "homepage": "https://github.com/ye1239677866-sketch/dsh-selfmedia-workbench",
+  "bugs": {
+    "url": "https://github.com/ye1239677866-sketch/dsh-selfmedia-workbench/issues"
+  }
+}

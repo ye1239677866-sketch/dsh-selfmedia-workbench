@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+
+# 运行期产物 / 本地数据
+*.log
+*.bak
+*.db
+*.db-journal
+# lib/client.js 是界面代码的构建产物，但**必须入库**：
+# package.json 的 exports["./client"] 指向它，DSH 启动时会读。
+# 文件缺失时 DSH 抛 "declares dsh.client but exports no ./client bundle"，
+# 整个客户端模块加载失败、应用起不来（macOS 上表现为闪退）。
+# 仓库里存的是占位版（技能列表为空），装完跑 install.py 会按本机技能重新生成。
+
+# 凭证
+.env
+.env.*
+aws.env
+*.pem
+*.key
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 构建期生成的快照 / 索引（体积大、可重建，不入库）
+lib/gzh-deep-stats.json
+lib/gzh-hot.snapshot.json
+lib/gzh-rank-summary.json
+lib/gzh-rank/
+lib/img-catalog.json
+lib/sports.snapshot.json
+lib/vd744-analysis.json
+lib/vd744-index.json
+lib/vd744-topics.md
+lib/xhs-hot.snapshot.json
+_d.json
+_t.json
+
+# 一次性迁移脚本（历史遗留，不是产品代码）
+tools/_patch_*.py
+
+# 构建临时目录
+_tmp/
+
+# 原始大截图（assets/ 下已有压缩版）
+docs/screenshots/
+
+# 运行期快照（装完跑 build.py 重新生成，不入库）
+lib/materials.snapshot.json
+lib/topics.generated.json
+
+# 运行期快照：含本地选题与抓取素材，装完跑 build.py 重新生成，不入库
+lib/db.snapshot.json
+
+# ── 开源发布脱敏 ──
+# 本机运行数据：数据库、上传图片、草稿、安装报告一律不进仓库
+workbench/
+image-studio/
+drafts/
+install-report.md
+dist/
+
+# 抓取技能的运行期临时文件
+skills/*/temp_articles.json
+
+# 安装器/构建缓存
+__pycache__/
+*.pyc
