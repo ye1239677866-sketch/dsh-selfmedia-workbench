@@ -143,7 +143,7 @@ python3 tools/pack.py --dry-run    # 只查看打包清单
 ## 第三方技能与许可证
 
 - **插件自身代码**采用 MIT 许可证，见 [LICENSE](LICENSE)。
-- `skills/` 下为第三方技能，版权与许可证归各自作者所有，详见 [SKILLS-CREDITS.md](SKILLS-CREDITS.md)；MIT 不覆盖这些技能。
+- `skills/` 下为第三方技能，版权与许可证归各自作者所有，详见 [SKILLS-CREDITS.md](SKILLS-CREDITS.md) 与 [THIRD-PARTY-NOTICE.md](THIRD-PARTY-NOTICE.md)；MIT 不覆盖这些技能。
 - 本项目仅做集成与编排，未修改第三方技能内部实现。
 - 致谢：早期设计与部分实现来自 [wm-1688/dsh-workbench](https://github.com/wm-1688/dsh-workbench)，按其 MIT 许可继续维护与改造。
 

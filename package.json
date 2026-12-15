@@ -33,7 +33,8 @@
     "DEVELOPMENT.md",
     "PLUGIN.md",
     "配图路线.md",
-    "writing-dna"
+    "writing-dna",
+    "THIRD-PARTY-NOTICE.md"
   ],
   "dsh": {
     "bundle": {
